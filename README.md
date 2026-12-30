@@ -1,6 +1,6 @@
 # Customer Segmentation Explorer
 
-Mini Project Sesi 15 (Python Programming for AI - Batch 8) - Project 3 dari 5 opsi. Mengelompokkan pelanggan berdasarkan pendapatan tahunan dan spending score memakai K-Means, dengan slider jumlah cluster (K) yang mengubah visualisasi secara **real-time**.
+Mini Project Sesi 15 (Python Programming for AI) - Project 3 dari 5 opsi. Mengelompokkan pelanggan berdasarkan pendapatan tahunan dan spending score memakai K-Means, dengan slider jumlah cluster (K) yang mengubah visualisasi secara **real-time**.
 
 Cocok untuk peserta dengan latar belakang: marketing, retail, atau yang suka eksplorasi visual. Tanpa LLM - output sangat visual dan mudah dipresentasikan.
 
@@ -75,4 +75,4 @@ Untuk keluar dari virtual environment kapan saja, jalankan `deactivate` (sama di
 
 ## Konteks
 
-Bagian dari Sesi 15 - Mini Project: Connecting the Dots, kurikulum Python Programming for AI Batch 8 (rubythalib.ai). Menggabungkan Sesi 6 (SQLite), Sesi 11 (K-Means Clustering), dan Sesi 14 (Streamlit deployment).
+Bagian dari Sesi 15 - Mini Project: Connecting the Dots, kurikulum Python Programming for AI (rubythalib.ai). Menggabungkan Sesi 6 (SQLite), Sesi 11 (K-Means Clustering), dan Sesi 14 (Streamlit deployment).
